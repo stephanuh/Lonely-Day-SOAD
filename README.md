@@ -1,2 +1,2 @@
 # Lonely-Day-SOAD
-python lyrics
+soad lyrics
